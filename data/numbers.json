@@ -1,0 +1,138 @@
+{
+ "modules": 1197,
+ "by_group": {
+  "app": 405,
+  "connector": 69,
+  "engine": 636,
+  "files": 87
+ },
+ "links": 5352,
+ "dynamic_links": 1096,
+ "engine_bytes": 16040347,
+ "engine_lines": 163222,
+ "connector_pulls_engine": 575,
+ "connector_pulls_files": 77,
+ "connector_pulls_engine_share": 0.904,
+ "connector_pulls_engine_bytes_share": 0.974,
+ "connector_pulls_app": 54,
+ "connector_pulls_app_touching_page": 0,
+ "engine_imports_app": 5,
+ "app_uses_engine": 624,
+ "engine_used_by_both": 571,
+ "files_touching_page": 3,
+ "app_touching_page": 225,
+ "engine_modules_touching_page": [],
+ "engine_no_dom_share": 1.0,
+ "longest_chain_links": 65,
+ "longest_chain": [
+  "app/main.js",
+  "app/cmdk.js",
+  "app/home.js",
+  "app/templates-ui.js",
+  "app/datastart.js",
+  "app/analysis-start.js",
+  "app/analysis-ui.js",
+  "app/learnlink.js",
+  "app/learn-ui.js",
+  "app/launcher.js",
+  "app/hints.js",
+  "app/easydraw.js",
+  "app/applevel.js",
+  "app/easyempty.js",
+  "app/quickroom.js",
+  "app/quicktiles.js",
+  "app/quickdrawing.js",
+  "app/quickshare.js",
+  "app/photorender.js",
+  "app/datatheme.js",
+  "app/mapkey.js",
+  "app/paneset.js",
+  "app/datalayers-ui.js",
+  "app/dropchoice.js",
+  "app/ifc-ui.js",
+  "app/ifc-update.js",
+  "app/view3d.js",
+  "app/easy3d.js",
+  "app/sharing-ui.js",
+  "app/embed-ui.js",
+  "app/doc-history.js",
+  "app/makedoc.js",
+  "app/docpresets-ui.js",
+  "app/roompack-ui.js",
+  "app/paidrender-ui.js",
+  "app/ideas-ui.js",
+  "app/support-ui.js",
+  "app/support-capture.js",
+  "io/snapshot.js",
+  "app/draw.js",
+  "app/stairs-ui.js",
+  "app/da.js",
+  "app/construction.js",
+  "app/arch-ui.js",
+  "core/agent.js",
+  "core/roompack.js",
+  "core/plansheets.js",
+  "io/counts-sheet.js",
+  "core/plancounts.js",
+  "core/itemschedule.js",
+  "core/myobjects.js",
+  "app/library-data.js",
+  "app/catalogue/index.js",
+  "app/catalogue/bt-index.js",
+  "app/catalogue/bt-warehouse.js",
+  "app/catalogue/bt-kit.js",
+  "app/catalogue/kit.js",
+  "app/library-fit.js",
+  "core/fitout.js",
+  "core/fitout-items.js",
+  "core/fitout-more.js",
+  "core/fitout-cat.js",
+  "core/fitout-cat-services.js",
+  "core/fitout-styles.js",
+  "core/fitout-bath.js",
+  "core/fitout-kit.js"
+ ],
+ "most_imported": [
+  [
+   "app/ui.js",
+   276
+  ],
+  [
+   "core/agent.js",
+   146
+  ],
+  [
+   "core/datalayers.js",
+   104
+  ],
+  [
+   "app/store.js",
+   102
+  ],
+  [
+   "core/fitout.js",
+   70
+  ],
+  [
+   "io/planexport.js",
+   55
+  ],
+  [
+   "core/datastyle.js",
+   53
+  ],
+  [
+   "core/fitout-kit.js",
+   49
+  ],
+  [
+   "core/datajoin.js",
+   47
+  ],
+  [
+   "app/clip.js",
+   40
+  ]
+ ],
+ "loops_closing_links": 119
+}

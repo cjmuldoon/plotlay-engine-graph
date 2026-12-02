@@ -1,0 +1,13 @@
+Plotlay, module by module
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+CODE
+  scripts/import_graph.py and the notebook in python/ are licensed under the MIT licence (LICENSE).
+
+DATA WE MADE
+  The tables in data/ (the import links, the modules with their sizes, the headline numbers) and the visuals are
+  licensed under Creative Commons Attribution 4.0 International (LICENSE-DATA). Please credit: "Plotlay, module by
+  module: Plotlay (getplotlay.com)".
+
+  They describe Plotlay's own app repository on 2 December 2026: module names, sizes in bytes and lines, whether a
+  module uses the browser's page, and which module imports which. No source code is included.
