@@ -1,29 +1,29 @@
 {
- "modules": 1197,
+ "modules": 1367,
  "by_group": {
-  "app": 405,
-  "connector": 69,
-  "engine": 636,
-  "files": 87
+  "app": 453,
+  "connector": 87,
+  "engine": 737,
+  "files": 90
  },
- "links": 5352,
- "dynamic_links": 1096,
- "engine_bytes": 16040347,
- "engine_lines": 163222,
- "connector_pulls_engine": 575,
- "connector_pulls_files": 77,
- "connector_pulls_engine_share": 0.904,
+ "links": 6172,
+ "dynamic_links": 1278,
+ "engine_bytes": 18620419,
+ "engine_lines": 196414,
+ "connector_pulls_engine": 670,
+ "connector_pulls_files": 80,
+ "connector_pulls_engine_share": 0.909,
  "connector_pulls_engine_bytes_share": 0.974,
  "connector_pulls_app": 54,
  "connector_pulls_app_touching_page": 0,
  "engine_imports_app": 5,
- "app_uses_engine": 624,
- "engine_used_by_both": 571,
+ "app_uses_engine": 725,
+ "engine_used_by_both": 666,
  "files_touching_page": 3,
- "app_touching_page": 225,
+ "app_touching_page": 254,
  "engine_modules_touching_page": [],
  "engine_no_dom_share": 1.0,
- "longest_chain_links": 65,
+ "longest_chain_links": 70,
  "longest_chain": [
   "app/main.js",
   "app/cmdk.js",
@@ -42,17 +42,16 @@
   "app/quickroom.js",
   "app/quicktiles.js",
   "app/quickdrawing.js",
-  "app/quickshare.js",
-  "app/photorender.js",
-  "app/datatheme.js",
-  "app/mapkey.js",
-  "app/paneset.js",
+  "app/facilities-ui.js",
+  "app/audit-ui.js",
+  "app/client.js",
   "app/datalayers-ui.js",
-  "app/dropchoice.js",
-  "app/ifc-ui.js",
-  "app/ifc-update.js",
-  "app/view3d.js",
-  "app/easy3d.js",
+  "app/livefeeds.js",
+  "app/datatheme.js",
+  "app/priority-ui.js",
+  "app/cockpit-ui.js",
+  "app/analysis-boards.js",
+  "app/usedin-ui.js",
   "app/sharing-ui.js",
   "app/embed-ui.js",
   "app/doc-history.js",
@@ -60,15 +59,21 @@
   "app/docpresets-ui.js",
   "app/roompack-ui.js",
   "app/paidrender-ui.js",
-  "app/ideas-ui.js",
-  "app/support-ui.js",
-  "app/support-capture.js",
-  "io/snapshot.js",
-  "app/draw.js",
-  "app/stairs-ui.js",
-  "app/da.js",
-  "app/construction.js",
-  "app/arch-ui.js",
+  "app/view3d.js",
+  "app/tabletop-ui.js",
+  "app/scanlink.js",
+  "app/phonecloud-ui.js",
+  "app/pointcloud-ui.js",
+  "app/ifc-ui.js",
+  "app/ifccheck-ui.js",
+  "app/estimates-ui.js",
+  "app/fitout-ui.js",
+  "core/furnishroom.js",
+  "core/drawingrooms.js",
+  "core/quickroom.js",
+  "core/quickroom-gym.js",
+  "core/quickroom-work.js",
+  "core/quickroom-kit.js",
   "core/agent.js",
   "core/roompack.js",
   "core/plansheets.js",
@@ -95,44 +100,44 @@
  "most_imported": [
   [
    "app/ui.js",
-   276
+   311
   ],
   [
    "core/agent.js",
-   146
+   167
   ],
   [
    "core/datalayers.js",
-   104
+   131
   ],
   [
    "app/store.js",
-   102
+   114
   ],
   [
    "core/fitout.js",
-   70
-  ],
-  [
-   "io/planexport.js",
-   55
+   76
   ],
   [
    "core/datastyle.js",
-   53
-  ],
-  [
-   "core/fitout-kit.js",
-   49
+   70
   ],
   [
    "core/datajoin.js",
-   47
+   62
   ],
   [
-   "app/clip.js",
-   40
+   "io/planexport.js",
+   60
+  ],
+  [
+   "core/agentframe.js",
+   54
+  ],
+  [
+   "core/fitout-kit.js",
+   50
   ]
  ],
- "loops_closing_links": 119
+ "loops_closing_links": 128
 }
